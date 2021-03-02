@@ -9,12 +9,12 @@ Le tutoriel reprend les étapes présentées sur le site officiel de Visual Stud
 
 ### Installation
 
-- [Windows](Installation Windows) __up__
+- [Windows](Installation-Windows) __up__
 
-- [Linux](vsc/linux/install) _soon_
+- [Linux](Installation-Linux) _soon_
 
 ### Prise en main de l'éditeur
 
-- [Windows](vsc/windows/ide) __up__
+- [Windows](IDE-Windows) __up__
 
-- [Linux](vsc/linux/ide) _soon_
+- [Linux](Linux-IDE) _soon_
