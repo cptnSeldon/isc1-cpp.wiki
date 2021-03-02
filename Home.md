@@ -18,3 +18,9 @@ Le tutoriel reprend les étapes présentées sur le site officiel de Visual Stud
 - [Windows](IDE-Windows) __up__
 
 - [Linux](Linux-IDE) _soon_
+
+### Liens
+
+#### Code Runner
+
+- [Soucis éditeur en read-only](https://stackoverflow.com/questions/54856374/cannot-edit-in-read-only-editor-vs-code/56463139 )
