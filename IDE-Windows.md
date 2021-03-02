@@ -77,30 +77,29 @@ Voilà, vous avez lancé votre premier programme avec Visual Studio Code :tada: 
 {
 	"version": "2.0.0",
 	"tasks": [
-		{
-			"type": "cppbuild",
-			"label": "C/C++: g++.exe générer le fichier actif",
-			"command": "C:\\Program Files\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe",
-			"args": [
-				"-g",
-				"${file}",
-				"-o",
-				"${fileDirname}\\${fileBasenameNoExtension}.exe"
-			],
-			"options": {
-				"cwd": "${workspaceFolder}"
-			},
-			"problemMatcher": [
-				"$gcc"
-			],
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			},
-			"detail": "compilateur : \"C:\\Program Files\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe\""
+	  {
+		"type": "shell",
+		"label": "C/C++: g++.exe build active file",
+		"command": "C:\\Program Files\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe",
+		"args": [
+			"-Wall",
+			"-g",
+			"${fileDirname}\\*.cpp",
+			"-o",
+			"${fileDirname}\\${fileBasenameNoExtension}.exe",
+			"-std=c++17"
+		],
+		"options": {
+		  "cwd": "${workspaceFolder}"
+		},
+		"problemMatcher": ["$gcc"],
+		"group": {
+		  "kind": "build",
+		  "isDefault": true
 		}
+	  }
 	]
-}
+  }
 
 ```
 
@@ -213,7 +212,7 @@ Vous pourrez laisser les autres champs tel-quel.
             "windowsSdkVersion": "10.0.17763.0",
             "compilerPath": "C:/Program Files/mingw-w64/x86_64-8.1.0-posix-seh-rt_v6-rev0/mingw64/bin/g++.exe",
             "cStandard": "c17",
-            "cppStandard": "c++20",
+            "cppStandard": "c++17",
             "intelliSenseMode": "gcc-x64"
         }
     ],
