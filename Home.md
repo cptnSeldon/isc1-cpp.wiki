@@ -9,7 +9,7 @@ Le tutoriel reprend les étapes présentées sur le site officiel de Visual Stud
 
 ### Installation
 
-- [Windows](vsc/windows/install) __up__
+- [Windows](Installation Windows) __up__
 
 - [Linux](vsc/linux/install) _soon_
 
