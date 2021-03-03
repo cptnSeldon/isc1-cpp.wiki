@@ -96,7 +96,8 @@ Voilà, vous avez lancé votre premier programme avec Visual Studio Code :tada: 
 		"group": {
 		  "kind": "build",
 		  "isDefault": true
-		}
+		},
+                "detail": "compilateur : \"C:\\Program Files\\mingw-w64\\x86_64-8.1.0-posix-seh-rt_v6-rev0\\mingw64\\bin\\g++.exe\""
 	  }
 	]
   }
