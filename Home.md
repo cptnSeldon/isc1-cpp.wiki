@@ -5,7 +5,7 @@ Le tutoriel reprend les étapes présentées sur le site officiel de Visual Stud
 
 - Date de création: **24.02.2021**
 
-- Dernière édition: **02.03.2021**
+- Dernière édition: **08.03.2021**
 
 ### Installation
 
